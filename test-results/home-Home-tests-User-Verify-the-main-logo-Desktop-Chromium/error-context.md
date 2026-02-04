@@ -1,0 +1,434 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Automation Test Store" [ref=e7] [cursor=pointer]:
+          - /url: https://automationteststore.com/
+          - img "Automation Test Store" [ref=e8]
+        - generic [ref=e10]:
+          - list [ref=e13]:
+            - listitem [ref=e14]:
+              - link "Login or register" [ref=e15] [cursor=pointer]:
+                - /url: https://automationteststore.com/index.php?rt=account/login
+          - generic [ref=e17]:
+            - generic [ref=e18]: Main Menu
+            - list [ref=e19]:
+              - listitem [ref=e20]:
+                - link " Specials" [ref=e21] [cursor=pointer]:
+                  - /url: https://automationteststore.com/index.php?rt=product/special
+                  - generic [ref=e22]: 
+                  - text: Specials
+              - listitem [ref=e23]:
+                - link " Account" [ref=e24] [cursor=pointer]:
+                  - /url: https://automationteststore.com/index.php?rt=account/account
+                  - generic [ref=e25]: 
+                  - text: Account
+                - text:  
+              - listitem [ref=e26]:
+                - link " Cart" [ref=e27] [cursor=pointer]:
+                  - /url: https://automationteststore.com/index.php?rt=checkout/cart
+                  - generic [ref=e28]: 
+                  - text: Cart
+              - listitem [ref=e29]:
+                - link " Checkout" [ref=e30] [cursor=pointer]:
+                  - /url: https://automationteststore.com/index.php?rt=checkout/shipping
+                  - generic [ref=e31]: 
+                  - text: Checkout
+          - generic [ref=e34]:
+            - textbox "Search Keywords" [ref=e35]
+            - generic "Go" [ref=e36] [cursor=pointer]:
+              - generic [ref=e37]: 
+    - generic [ref=e39]:
+      - list [ref=e41]:
+        - listitem [ref=e42]:
+          - generic [ref=e44]: $ US Dollar
+      - list [ref=e47]:
+        - listitem [ref=e48]:
+          - link " 0 Items - $0.00" [ref=e49] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=checkout/cart
+            - generic [ref=e50]: 
+            - text: 0 Items - $0.00
+          - text:   
+      - generic [ref=e53]:
+        - link "Facebook" [ref=e54] [cursor=pointer]:
+          - /url: http://www.facebook.com
+        - link "Twitter" [ref=e55] [cursor=pointer]:
+          - /url: https://twitter.com/
+        - link "Linkedin" [ref=e56] [cursor=pointer]:
+          - /url: https://uk.linkedin.com/
+  - navigation [ref=e60]:
+    - list [ref=e61]:
+      - listitem [ref=e62]:
+        - link "Home" [ref=e63] [cursor=pointer]:
+          - /url: https://automationteststore.com/
+        - text:      
+      - listitem [ref=e64]:
+        - link "Apparel & accessories" [ref=e65] [cursor=pointer]:
+          - /url: https://automationteststore.com/index.php?rt=product/category&path=68
+      - listitem [ref=e66]:
+        - link "Makeup" [ref=e67] [cursor=pointer]:
+          - /url: https://automationteststore.com/index.php?rt=product/category&path=36
+      - listitem [ref=e68]:
+        - link "Skincare" [ref=e69] [cursor=pointer]:
+          - /url: https://automationteststore.com/index.php?rt=product/category&path=43
+      - listitem [ref=e70]:
+        - link "Fragrance" [ref=e71] [cursor=pointer]:
+          - /url: https://automationteststore.com/index.php?rt=product/category&path=49
+      - listitem [ref=e72]:
+        - link "Men" [ref=e73] [cursor=pointer]:
+          - /url: https://automationteststore.com/index.php?rt=product/category&path=58
+      - listitem [ref=e74]:
+        - link "Hair Care" [ref=e75] [cursor=pointer]:
+          - /url: https://automationteststore.com/index.php?rt=product/category&path=52
+      - listitem [ref=e76]:
+        - link "Books" [ref=e77] [cursor=pointer]:
+          - /url: https://automationteststore.com/index.php?rt=product/category&path=65
+  - generic [ref=e81]:
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - generic [ref=e86]: 
+        - generic [ref=e87]:
+          - heading "Fast shipping" [level=2] [ref=e88]
+          - text: For every order placed!
+      - generic [ref=e89]:
+        - generic [ref=e91]: 
+        - generic [ref=e92]:
+          - heading "Easy Payments" [level=2] [ref=e93]
+          - text: Check out as guest!
+      - generic [ref=e94]:
+        - generic [ref=e96]: 
+        - generic [ref=e97]:
+          - heading "Shipping Options" [level=2] [ref=e98]
+          - text: Get items faster!
+      - generic [ref=e99]:
+        - generic [ref=e101]: 
+        - generic [ref=e102]:
+          - heading "Large Variety" [level=2] [ref=e103]
+          - text: Many different products available
+    - heading "Welcome to the Automation Test Store! This is not a real store. No orders are actually placed or any payments taken. It is recommended you use test data when practicing using this site. This site is to be used for educational purposes only. Enjoy!" [level=4] [ref=e107]:
+      - text: Welcome to the Automation Test Store!
+      - text: This is not a real store. No orders are actually placed or any payments taken.
+      - text: It is recommended you use test data when practicing using this site.
+      - text: This site is to be used for educational purposes only. Enjoy!
+    - generic [ref=e110]:
+      - heading "FeaturedSee Our Most featured Products" [level=1] [ref=e111]
+      - generic:
+        - generic [ref=e112]:
+          - link "Skinsheen Bronzer Stick" [ref=e115] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=50
+          - generic [ref=e116]:
+            - link [ref=e117] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=50
+            - generic [ref=e118]:
+              - link "" [ref=e119] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e120]: 
+              - generic [ref=e122]: $29.50
+        - generic [ref=e123]:
+          - link "BeneFit Girl Meets Pearl" [ref=e126] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=51
+          - generic [ref=e127]:
+            - link [ref=e129] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=51
+            - generic [ref=e130]:
+              - link "" [ref=e131] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e132]: 
+              - generic [ref=e133]:
+                - generic [ref=e134]: $19.00
+                - generic [ref=e135]: $30.00
+        - generic [ref=e136]:
+          - link "Benefit Bella Bamba" [ref=e139] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=52
+          - generic [ref=e140]:
+            - link [ref=e141] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=52
+            - generic [ref=e142]:
+              - link "" [ref=e143] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e144]: 
+              - generic [ref=e146]: $28.00
+        - generic [ref=e147]:
+          - link "Tropiques Minerale Loose Bronzer" [ref=e150] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=53
+          - generic [ref=e151]:
+            - link [ref=e152] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=53
+            - generic [ref=e153]:
+              - link "" [ref=e154] [cursor=pointer]:
+                - /url: https://automationteststore.com/index.php?rt=product/product&product_id=53
+                - generic [ref=e155]: 
+              - generic [ref=e157]: $38.50
+    - generic [ref=e160]:
+      - heading "Latest ProductsSee New Products" [level=1] [ref=e161]
+      - generic:
+        - generic [ref=e162]:
+          - link "Absolute Anti-Age Spot Replenishing Unifying TreatmentSPF 15" [ref=e165] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=68
+          - generic [ref=e166]:
+            - link [ref=e167] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=68
+            - generic [ref=e168]:
+              - link "" [ref=e169] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e170]: 
+              - generic [ref=e172]: $42.00
+        - generic [ref=e173]:
+          - link "Absolue Eye Precious Cells" [ref=e176] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=65
+          - generic [ref=e177]:
+            - link [ref=e179] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=65
+            - generic [ref=e180]:
+              - link "" [ref=e181] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e182]: 
+              - generic [ref=e183]:
+                - generic [ref=e184]: $89.00
+                - generic [ref=e185]: $105.00
+        - generic [ref=e186]:
+          - link "Total Moisture Facial Cream" [ref=e189] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=66
+          - generic [ref=e190]:
+            - link [ref=e191] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=66
+            - generic [ref=e192]:
+              - link "" [ref=e193] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e194]: 
+              - generic [ref=e196]: $38.00
+        - generic [ref=e197]:
+          - link "Flash Bronzer Body Gel" [ref=e200] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=67
+          - generic [ref=e201]:
+            - link [ref=e203] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=67
+            - generic [ref=e204]:
+              - link "" [ref=e205] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e206]: 
+              - generic [ref=e207]:
+                - generic [ref=e208]: $29.00
+                - generic [ref=e209]: $34.50
+    - generic [ref=e212]:
+      - heading "BestsellersSee Best Selling Products" [level=1] [ref=e213]
+      - generic:
+        - generic [ref=e214]:
+          - link "Skinsheen Bronzer Stick" [ref=e217] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=50
+          - generic [ref=e218]:
+            - link [ref=e219] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=50
+            - generic [ref=e220]:
+              - link "" [ref=e221] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e222]: 
+              - generic [ref=e224]: $29.50
+        - generic [ref=e225]:
+          - link "New Ladies High Wedge Heel Toe Thong Diamante Flip Flop Sandals" [ref=e228] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=116
+          - generic [ref=e229]:
+            - link [ref=e230] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=116
+            - generic [ref=e231]:
+              - link "" [ref=e232] [cursor=pointer]:
+                - /url: https://automationteststore.com/index.php?rt=product/product&product_id=116
+                - generic [ref=e233]: 
+              - generic [ref=e235]: $26.00
+        - generic [ref=e236]:
+          - link "Tropiques Minerale Loose Bronzer" [ref=e239] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=53
+          - generic [ref=e240]:
+            - link [ref=e241] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=53
+            - generic [ref=e242]:
+              - link "" [ref=e243] [cursor=pointer]:
+                - /url: https://automationteststore.com/index.php?rt=product/product&product_id=53
+                - generic [ref=e244]: 
+              - generic [ref=e246]: $38.50
+        - generic [ref=e247]:
+          - link "Absolue Eye Precious Cells" [ref=e250] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=65
+          - generic [ref=e251]:
+            - link [ref=e253] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=65
+            - generic [ref=e254]:
+              - link "" [ref=e255] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e256]: 
+              - generic [ref=e257]:
+                - generic [ref=e258]: $89.00
+                - generic [ref=e259]: $105.00
+    - generic [ref=e262]:
+      - heading "SpecialsSee Products On Sale" [level=1] [ref=e263]
+      - generic:
+        - generic [ref=e264]:
+          - link "Absolue Eye Precious Cells" [ref=e267] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=65
+          - generic [ref=e268]:
+            - link [ref=e270] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=65
+            - generic [ref=e271]:
+              - link "" [ref=e272] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e273]: 
+              - generic [ref=e274]:
+                - generic [ref=e275]: $89.00
+                - generic [ref=e276]: $105.00
+        - generic [ref=e277]:
+          - link "Acqua Di Gio Pour Homme" [ref=e280] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=80
+          - generic [ref=e281]:
+            - link [ref=e283] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=80
+            - generic [ref=e284]:
+              - link "" [ref=e285] [cursor=pointer]:
+                - /url: https://automationteststore.com/index.php?rt=product/product&product_id=80
+                - generic [ref=e286]: 
+              - generic [ref=e287]:
+                - generic [ref=e288]: $45.00
+                - generic [ref=e289]: $59.00
+        - generic [ref=e290]:
+          - link "BeneFit Girl Meets Pearl" [ref=e293] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=51
+          - generic [ref=e294]:
+            - link [ref=e296] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=51
+            - generic [ref=e297]:
+              - link "" [ref=e298] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e299]: 
+              - generic [ref=e300]:
+                - generic [ref=e301]: $19.00
+                - generic [ref=e302]: $30.00
+        - generic [ref=e303]:
+          - link "Brunette expressions Conditioner" [ref=e306] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/product&product_id=72
+          - generic [ref=e307]:
+            - link [ref=e309] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/product&product_id=72
+            - generic [ref=e310]:
+              - link "" [ref=e311] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e312]: 
+              - generic [ref=e313]:
+                - generic [ref=e314]: $24.00
+                - generic [ref=e315]: $27.00
+    - generic [ref=e318]:
+      - heading "Brands Scrolling List" [level=1] [ref=e319]: Brands Scrolling List
+      - generic [ref=e320]:
+        - list:
+          - listitem [ref=e321]:
+            - link "Benefit" [ref=e323] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=12
+              - img "Benefit" [ref=e324]
+          - listitem [ref=e325]:
+            - link "Pantene" [ref=e327] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=17
+              - img "Pantene" [ref=e328]
+          - listitem [ref=e329]:
+            - link "M·A·C" [ref=e331] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=11
+              - img "M·A·C" [ref=e332]
+          - listitem [ref=e333]:
+            - link "Lancôme" [ref=e335] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=15
+              - img "Lancôme" [ref=e336]
+          - listitem [ref=e337]:
+            - link "Gucci" [ref=e339] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=20
+              - img "Gucci" [ref=e340]
+          - listitem [ref=e341]:
+            - link "Giorgio Armani" [ref=e343] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=19
+              - img "Giorgio Armani" [ref=e344]
+          - listitem [ref=e345]:
+            - link "Dove" [ref=e347] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=18
+              - img "Dove" [ref=e348]
+          - listitem [ref=e349]:
+            - link "Calvin Klein" [ref=e351] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=13
+              - img "Calvin Klein" [ref=e352]
+          - listitem [ref=e353]:
+            - link "Bvlgari" [ref=e355] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=14
+              - img "Bvlgari" [ref=e356]
+          - listitem [ref=e357]:
+            - link "Sephora" [ref=e359] [cursor=pointer]:
+              - /url: https://automationteststore.com/index.php?rt=product/manufacturer&manufacturer_id=16
+              - img "Sephora" [ref=e360]
+        - link "<" [ref=e361] [cursor=pointer]:
+          - /url: "#"
+        - link ">" [ref=e362] [cursor=pointer]:
+          - /url: "#"
+  - contentinfo [ref=e366]:
+    - generic [ref=e368]:
+      - generic [ref=e371]:
+        - heading "About Us" [level=2] [ref=e372]
+        - paragraph [ref=e373]: This store has been created to enable students to practice their automation testing skills. This is not a real store, no orders are actually placed or payments taken. This store is to be used for educational purposes only.
+      - generic [ref=e376]:
+        - heading "Contact Us" [level=2] [ref=e377]
+        - list [ref=e378]:
+          - listitem [ref=e379]:
+            - generic [ref=e380]: 
+            - text: +123 456 7890
+          - listitem [ref=e381]:
+            - generic [ref=e382]: 
+            - text: admin@automationteststore.com
+      - generic [ref=e385]:
+        - heading "Testimonials" [level=2] [ref=e386]
+        - generic [ref=e387]:
+          - list
+      - generic [ref=e390]:
+        - heading "Newsletter Signup" [level=2] [ref=e391]
+        - generic [ref=e392]:  Sign up to Our Newsletter & get attractive Offers by subscribing to our newsletters.
+        - generic [ref=e395]:
+          - textbox "Subscribe to Newsletter" [ref=e396]
+          - button "Subscribe" [ref=e398] [cursor=pointer]
+    - generic [ref=e400]:
+      - list [ref=e403]:
+        - listitem [ref=e404]:
+          - link "About Us" [ref=e406] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/content&content_id=1
+        - listitem [ref=e407]:
+          - link "Privacy Policy" [ref=e409] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/content&content_id=2
+        - listitem [ref=e410]:
+          - link "Return Policy" [ref=e412] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/content&content_id=3
+        - listitem [ref=e413]:
+          - link "Shipping" [ref=e415] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/content&content_id=4
+        - listitem [ref=e416]:
+          - link "Contact Us" [ref=e417] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/contact
+        - listitem [ref=e418]:
+          - link "Site Map" [ref=e419] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/sitemap
+        - listitem [ref=e420]:
+          - link "Login" [ref=e421] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=account/login
+      - generic [ref=e423]:
+        - link "Facebook" [ref=e424] [cursor=pointer]:
+          - /url: http://www.facebook.com
+        - link "Twitter" [ref=e425] [cursor=pointer]:
+          - /url: https://twitter.com/
+        - link "Linkedin" [ref=e426] [cursor=pointer]:
+          - /url: https://uk.linkedin.com/
+    - generic [ref=e428]:
+      - img "payments" [ref=e431]
+      - generic [ref=e432]:
+        - text: Powered By
+        - link "AbanteCart" [ref=e433] [cursor=pointer]:
+          - /url: http://www.abantecart.com
+        - text: Automation Test Store © 2026
+      - link "Support AbanteCart eCommerce" [ref=e436] [cursor=pointer]:
+        - /url: http://www.abantecart.com/contribute-to-abantecart
+        - img "Support AbanteCart eCommerce" [ref=e437]
+    - link "Back to top" [ref=e438] [cursor=pointer]:
+      - /url: "#"
+```

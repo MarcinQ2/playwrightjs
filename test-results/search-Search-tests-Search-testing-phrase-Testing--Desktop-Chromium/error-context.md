@@ -1,0 +1,194 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Automation Test Store" [ref=e7] [cursor=pointer]:
+          - /url: https://automationteststore.com/
+          - img "Automation Test Store" [ref=e8]
+        - generic [ref=e10]:
+          - list [ref=e13]:
+            - listitem [ref=e14]:
+              - link "Login or register" [ref=e15] [cursor=pointer]:
+                - /url: https://automationteststore.com/index.php?rt=account/login
+          - generic [ref=e17]:
+            - generic [ref=e18]: Main Menu
+            - list [ref=e19]:
+              - listitem [ref=e20]:
+                - link " Specials" [ref=e21] [cursor=pointer]:
+                  - /url: https://automationteststore.com/index.php?rt=product/special
+                  - generic [ref=e22]: 
+                  - text: Specials
+              - listitem [ref=e23]:
+                - link " Account" [ref=e24] [cursor=pointer]:
+                  - /url: https://automationteststore.com/index.php?rt=account/account
+                  - generic [ref=e25]: 
+                  - text: Account
+                - text:  
+              - listitem [ref=e26]:
+                - link " Cart" [ref=e27] [cursor=pointer]:
+                  - /url: https://automationteststore.com/index.php?rt=checkout/cart
+                  - generic [ref=e28]: 
+                  - text: Cart
+              - listitem [ref=e29]:
+                - link " Checkout" [ref=e30] [cursor=pointer]:
+                  - /url: https://automationteststore.com/index.php?rt=checkout/shipping
+                  - generic [ref=e31]: 
+                  - text: Checkout
+          - generic [ref=e34]:
+            - textbox "Search Keywords" [ref=e35]
+            - generic "Go" [ref=e36] [cursor=pointer]:
+              - generic [ref=e37]: 
+    - generic [ref=e39]:
+      - list [ref=e41]:
+        - listitem [ref=e42]:
+          - generic [ref=e44]: $ US Dollar
+      - list [ref=e47]:
+        - listitem [ref=e48]:
+          - link " 0 Items - $0.00" [ref=e49] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=checkout/cart
+            - generic [ref=e50]: 
+            - text: 0 Items - $0.00
+          - text:   
+      - generic [ref=e53]:
+        - link "Facebook" [ref=e54] [cursor=pointer]:
+          - /url: http://www.facebook.com
+        - link "Twitter" [ref=e55] [cursor=pointer]:
+          - /url: https://twitter.com/
+        - link "Linkedin" [ref=e56] [cursor=pointer]:
+          - /url: https://uk.linkedin.com/
+  - generic [ref=e57]:
+    - navigation [ref=e60]:
+      - list [ref=e61]:
+        - listitem [ref=e62]:
+          - link "Home" [ref=e63] [cursor=pointer]:
+            - /url: https://automationteststore.com/
+          - text:      
+        - listitem [ref=e64]:
+          - link "Apparel & accessories" [ref=e65] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/category&path=68
+        - listitem [ref=e66]:
+          - link "Makeup" [ref=e67] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/category&path=36
+        - listitem [ref=e68]:
+          - link "Skincare" [ref=e69] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/category&path=43
+        - listitem [ref=e70]:
+          - link "Fragrance" [ref=e71] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/category&path=49
+        - listitem [ref=e72]:
+          - link "Men" [ref=e73] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/category&path=58
+        - listitem [ref=e74]:
+          - link "Hair Care" [ref=e75] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/category&path=52
+        - listitem [ref=e76]:
+          - link "Books" [ref=e77] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=product/category&path=65
+    - list [ref=e80]:
+      - listitem [ref=e81]:
+        - link " Home" [ref=e82] [cursor=pointer]:
+          - /url: https://automationteststore.com/
+          - generic "Home" [ref=e83]: 
+          - text: Home
+      - listitem [ref=e84]:
+        - text: 
+        - link "Search" [ref=e85] [cursor=pointer]:
+          - /url: https://automationteststore.com/index.php?rt=product/search&category_id=0
+  - generic [ref=e89]:
+    - heading " Search" [level=1] [ref=e90]:
+      - generic [ref=e91]:
+        - generic [ref=e92]: 
+        - text: Search
+    - generic [ref=e93]:
+      - heading "Search Criteria" [level=4] [ref=e94]
+      - group [ref=e96]:
+        - textbox [ref=e99]
+        - combobox [ref=e102]:
+          - option "All Categories" [selected]
+          - option "Apparel & accessories"
+          - option "Makeup"
+          - option "Skincare"
+          - option "Fragrance"
+          - option "Men"
+          - option "Hair Care"
+          - option "Books"
+        - generic [ref=e104]:
+          - checkbox "Search in product descriptions" [ref=e105]
+          - text: Search in product descriptions
+        - generic [ref=e107]:
+          - checkbox "Search in product model" [ref=e108]
+          - text: Search in product model
+        - button " Search" [ref=e111] [cursor=pointer]:
+          - generic [ref=e112]: 
+          - text: Search
+      - heading "Products meeting the search criteria" [level=4] [ref=e113]
+      - generic [ref=e114]: There is no product that matches the search criteria.
+  - contentinfo [ref=e118]:
+    - generic [ref=e120]:
+      - generic [ref=e123]:
+        - heading "About Us" [level=2] [ref=e124]
+        - paragraph [ref=e125]: This store has been created to enable students to practice their automation testing skills. This is not a real store, no orders are actually placed or payments taken. This store is to be used for educational purposes only.
+      - generic [ref=e128]:
+        - heading "Contact Us" [level=2] [ref=e129]
+        - list [ref=e130]:
+          - listitem [ref=e131]:
+            - generic [ref=e132]: 
+            - text: +123 456 7890
+          - listitem [ref=e133]:
+            - generic [ref=e134]: 
+            - text: admin@automationteststore.com
+      - generic [ref=e137]:
+        - heading "Testimonials" [level=2] [ref=e138]
+        - generic [ref=e139]:
+          - list
+      - generic [ref=e142]:
+        - heading "Newsletter Signup" [level=2] [ref=e143]
+        - generic [ref=e144]:  Sign up to Our Newsletter & get attractive Offers by subscribing to our newsletters.
+        - generic [ref=e147]:
+          - textbox "Subscribe to Newsletter" [ref=e148]
+          - button "Subscribe" [ref=e150] [cursor=pointer]
+    - generic [ref=e152]:
+      - list [ref=e155]:
+        - listitem [ref=e156]:
+          - link "About Us" [ref=e158] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/content&content_id=1
+        - listitem [ref=e159]:
+          - link "Privacy Policy" [ref=e161] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/content&content_id=2
+        - listitem [ref=e162]:
+          - link "Return Policy" [ref=e164] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/content&content_id=3
+        - listitem [ref=e165]:
+          - link "Shipping" [ref=e167] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/content&content_id=4
+        - listitem [ref=e168]:
+          - link "Contact Us" [ref=e169] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/contact
+        - listitem [ref=e170]:
+          - link "Site Map" [ref=e171] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=content/sitemap
+        - listitem [ref=e172]:
+          - link "Login" [ref=e173] [cursor=pointer]:
+            - /url: https://automationteststore.com/index.php?rt=account/login
+      - generic [ref=e175]:
+        - link "Facebook" [ref=e176] [cursor=pointer]:
+          - /url: http://www.facebook.com
+        - link "Twitter" [ref=e177] [cursor=pointer]:
+          - /url: https://twitter.com/
+        - link "Linkedin" [ref=e178] [cursor=pointer]:
+          - /url: https://uk.linkedin.com/
+    - generic [ref=e180]:
+      - link "Support AbanteCart eCommerce" [ref=e183] [cursor=pointer]:
+        - /url: http://www.abantecart.com/contribute-to-abantecart
+        - img "Support AbanteCart eCommerce" [ref=e184]
+      - generic [ref=e185]:
+        - text: Powered By
+        - link "AbanteCart" [ref=e186] [cursor=pointer]:
+          - /url: http://www.abantecart.com
+        - text: Automation Test Store © 2026
+    - link "Back to top" [ref=e187] [cursor=pointer]:
+      - /url: "#"
+```
